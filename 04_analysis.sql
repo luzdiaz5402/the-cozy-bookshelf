@@ -31,3 +31,15 @@ FROM books
 WHERE rating IS NOT NULL
 GROUP BY genre
 ORDER BY average_rating DESC;
+
+-- Calculate reading progress percentage
+
+SELECT
+    COUNT(*) AS total_books,
+    COUNT(CASE WHEN reading_status = 'Read' THEN 1 END) AS books_read,
+    ROUND(
+        COUNT(CASE WHEN reading_status = 'Read' THEN 1 END)
+        * 100.0 / COUNT(*),
+        2
+    ) AS reading_progress_percentage
+FROM books;
