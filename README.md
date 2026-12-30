@@ -7,7 +7,7 @@ A cozy little corner of GitHub where books meet SQL.
 ## 🌸 About This Project
 
 The Cozy Bookshelf is a beginner-friendly SQL project
-designed to organize books, track reading progress,
+designed to organize my books, track reading progress,
 and explore reading preferences.
 
 As someone who loves books and previously worked
